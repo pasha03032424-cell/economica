@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Dark mode lewat class "dark" di <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Warna identitas ECONOMICA */
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.75rem;
+  --color-merah: #2563eb;
+  --color-cyan-brand: #06b6d4;
+  --color-navy: #101827;
+  --color-navy-2: #1b2638;
+  --color-biru: #1d4ed8;
+}
+
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { letter-spacing: -0.015em; text-wrap: balance; }
+.dark .text-biru { color: #8db4f0; }
+.dark .text-merah { color: #67e8f9; }
+.dark .text-rose-600 { color: #fb7185; }
+.dark .text-slate-500 { color: #94a3b8; }
+
+@layer base {
+  button, a, input, select, textarea { transition: background-color .15s, border-color .15s, opacity .15s; }
+  button:not(:disabled), select { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  button:not(:disabled):active { opacity: .8; }
+  :focus-visible { outline: 2px solid #5b8def; outline-offset: 2px; }
+}
+
+/* Transisi halus saat berpindah halaman */
+@keyframes masuk { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.page-enter { animation: masuk .25s ease-out; }
+@media (prefers-reduced-motion: reduce) { .page-enter { animation: none; } }
+
+/* Warna grafik Review Center mengikuti tema */
+.rv { --rv-line: #1d4ed8; --rv-grid: #e2e8f0; --rv-axis: #64748b; }
+.dark .rv { --rv-line: #8db4f0; --rv-grid: #ffffff1a; --rv-axis: #94a3b8; }
