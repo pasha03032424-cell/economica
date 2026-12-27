@@ -1,4 +1,4 @@
-import { LayoutDashboard, Wrench, Calculator, FileText, GraduationCap, Gamepad2, Landmark, Bot, Users, Info, Mail, ScanText, ImagePlus, FileImage, Code2, MessageSquareQuote, TrendingUp } from "lucide-react";
+import { LayoutDashboard, Wrench, Calculator, FileText, GraduationCap, Gamepad2, Landmark, Bot, Users, Info, Mail, ScanText, ImagePlus, FileImage, Code2, MessageSquareQuote, TrendingUp, Newspaper } from "lucide-react";
 
 // Daftar semua halaman. "stage" = tahap pengerjaan.
 // Halaman dengan stage > CURRENT_STAGE menampilkan status "sedang dibangun".
@@ -12,6 +12,7 @@ export const pages = [
   { path: "/documents", name: "Document Tools", icon: FileText, stage: 4, group: "Tools", desc: "PDF, gambar, QR, teks", keywords: "ocr scanner pdf scanner image to pdf pdf to image code generator kode html css react kompres gabung pisah merge split jpg png gambar qr code word counter huruf" },
   { path: "/education", name: "Education", icon: GraduationCap, stage: 5, group: "Belajar", desc: "Pancasila, UUD 1945, kewarganegaraan", keywords: "pancasila sila sejarah uud 1945 kewarganegaraan kamus materi rangkuman" },
   { path: "/quiz", name: "Quiz & Games", icon: Gamepad2, stage: 5, group: "Belajar", desc: "Kuis dengan skor dan pembahasan", keywords: "kuis pancasila sejarah lambang logika matematika skor" },
+  { path: "/bedah-berita", name: "Bedah Berita & Sila", icon: Newspaper, stage: 8, group: "Belajar", desc: "Bedah kasus berita, pelanggaran sila, dan zona abu-abu", keywords: "berita sila pancasila kasus paradoks zona abu analisis kritis" },
   { path: "/information", name: "Public Information", icon: Landmark, stage: 6, group: "Informasi", desc: "Tautan ke sumber resmi", keywords: "cpns casn beasiswa pendidikan kampus pelayanan publik peraturan" },
   { path: "/market", name: "Market Harian", icon: TrendingUp, stage: 8, group: "Informasi", desc: "Kripto, emas, dan kurs USD/IDR", keywords: "bitcoin crypto emas dolar rupiah kurs harga pasar" },
   { path: "/ai", name: "AI Assistant", icon: Bot, stage: 6, group: "Informasi", desc: "Chat asisten belajar", keywords: "ai chat asisten tanya" },

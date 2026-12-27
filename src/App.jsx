@@ -9,6 +9,7 @@ const AllTools = lazy(() => import("./pages/AllTools.jsx"));
 const Documents = lazy(() => import("./pages/Documents.jsx"));
 const Education = lazy(() => import("./pages/Education.jsx"));
 const Quiz = lazy(() => import("./pages/Quiz.jsx"));
+const BedahBerita = lazy(() => import("./pages/BedahBerita.jsx"));
 const Information = lazy(() => import("./pages/Information.jsx"));
 const Ai = lazy(() => import("./pages/Ai.jsx"));
 const Community = lazy(() => import("./pages/Community.jsx"));
@@ -19,7 +20,7 @@ import StagePage from "./components/StagePage.jsx";
 import { pages } from "./utils/navigation.js";
 
 // Halaman yang sudah dibuat. Tambahkan di sini setiap tahap selesai.
-const built = { "/dashboard": <Dashboard />, "/productivity": <Productivity />, "/tools": <AllTools />, "/documents": <Documents />, "/education": <Education />, "/quiz": <Quiz />, "/information": <Information />, "/ai": <Ai />, "/community": <Community />, "/review": <Review />, "/market": <Market />, "/about": <About />, "/contact": <Contact /> };
+const built = { "/dashboard": <Dashboard />, "/productivity": <Productivity />, "/tools": <AllTools />, "/documents": <Documents />, "/education": <Education />, "/quiz": <Quiz />, "/bedah-berita": <BedahBerita />, "/information": <Information />, "/ai": <Ai />, "/community": <Community />, "/review": <Review />, "/market": <Market />, "/about": <About />, "/contact": <Contact /> };
 
 export default function App() {
   return (
